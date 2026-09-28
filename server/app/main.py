@@ -10,6 +10,8 @@ from app.routers.billing_route import router as billing_router
 from app.services.vector_store import initialize_vector_store
 from app.services.rag import build_prompt, build_llm
 
+import utils.transport
+import utils.session
 # Lifespan event to initialize the vector store on startup for just one time
 # rather than creating N instances of the vector store for each request from the user. For details see ARC.md file
 
